@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-green: #10B981;
+  --color-brand-yellow: #F59E0B;
+  --color-brand-red: #EF4444;
+  --color-brand-dark: #0F172A;
+  --color-brand-light: #F8FAFC;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-light text-slate-800 antialiased;
+  }
+}
